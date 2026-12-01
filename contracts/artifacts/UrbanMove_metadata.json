@@ -122,6 +122,34 @@
 			},
 			{
 				"inputs": [],
+				"name": "getBookingDetails",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					},
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					},
+					{
+						"internalType": "enum UrbanMove.BookingStatus",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
 				"name": "passenger",
 				"outputs": [
 					{
@@ -175,11 +203,11 @@
 	},
 	"sources": {
 		"UrbanMove.sol": {
-			"keccak256": "0x419f545487f7494d2c32ba7d5203cd8f644d608e1cecb6d396a45352dda440cd",
+			"keccak256": "0x2ec02ca3f34b6561227cc59c17e76cd3ed95bc82a4e42f8c13aaee400069f8f5",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://a2aafe4e01d24778430ae37ffca126b8a8be8c5d7defd51295282d3f8ce60ab4",
-				"dweb:/ipfs/QmTDtkyCfzeM2SsDUJ6jhDnckUTjgN6KpUGACJyYHoMqWS"
+				"bzz-raw://84083a84db120e6e77c11ba656cb933d61c816e5e31eb0a21715a08ec024a2e9",
+				"dweb:/ipfs/QmUwbvKv3RLxAogonbnZmF1PEweTxf2rG29CgiX1Ns3mAT"
 			]
 		}
 	},

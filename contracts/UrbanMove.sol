@@ -49,10 +49,7 @@ contract UrbanMove {
     }
 
     function confirmAndPay() public {
-        require(
-            msg.sender == passenger,
-            "Only passenger can confirm payment"
-        );
+        require(msg.sender == passenger, "Only passenger can confirm payment");
 
         require(
             status == BookingStatus.JourneyCompleted,
@@ -69,4 +66,11 @@ contract UrbanMove {
         emit PaymentReleased(passenger, driver, amount);
     }
 
+    function getBookingDetails()
+        public
+        view
+        returns (address, address, uint256, BookingStatus)
+    {
+        return (passenger, driver, FARE, status);
+    }
 }
